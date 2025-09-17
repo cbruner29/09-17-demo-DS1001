@@ -89,7 +89,10 @@ In the next tutorial, we'll dive deeper into why Git specifically has become the
 Before moving on, think about these questions:
 
 1. Can you think of a time when version control would have saved you from losing work?
+   When completing assignments in Canvas, the text editor doesn't always save my work. Because of this, I have sometimes lost half an hour to an hour of progress.
 2. What challenges do you face when working on group projects?
+   When working on group projects, my teammates and I often run into issues with communication and decision-making.
 3. How do you currently keep track of different versions of your files?
+   I currently manage different versions of my files using version history/version control in programs that have it (google docs, word, etc.) but on other programs I usually save after a certain amount of time or changes.
 
 Write your answers in a text file and save it. We'll use this file in later exercises!
